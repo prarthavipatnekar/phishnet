@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+beautifulsoup4
+torch
+transformers
+pytest
+joblib
